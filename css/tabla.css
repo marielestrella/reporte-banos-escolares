@@ -1,0 +1,32 @@
+.t{
+	width: 35%;
+	margin:100px auto;
+	box-sizing:border-box;
+	border-style:1px solid lightgrey;
+	text-align:center;
+	border-collapse:collapse;
+}
+.t tr,td,th{
+	padding:5px 10px;
+	border-style:1px solid lightgrey;
+}
+/*.t button{
+	box-shadow: 0 0 1px #333;
+	padding: 3px 10px;
+	border-radius:5px;
+	cursor:pointer;
+	border:transparent;
+	background: #eee;
+}*/
+.t td{
+	transition: all 0.5s;
+	-webkit-transition: all 0.5s;
+	-moz-transition: all 0.5s;
+	-ms-transition: all 0.5s;
+	-o-transition: all 0.5s;
+}
+.t td:focus{
+	background:darkorange;
+	color:white;
+	transform: translateY(-40px) rotateX(360deg);
+}

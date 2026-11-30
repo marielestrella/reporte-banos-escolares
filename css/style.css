@@ -1,0 +1,250 @@
+.body{
+			/*background: #FD600B;*/
+			/*background:#471112;*/
+			/*background:#AE3C3B;*/
+			//background:#471112;
+			background: gradient(linear, left top, left bottom, color-stop(50%,#471112), color-stop(100%,#AE3C3B), color-stop(0%,#AE3C3B), color-stop(50%,#471112));
+			background: -webkit-gradient(linear, left top, left bottom, color-stop(50%,#471112), color-stop(100%,#AE3C3B), color-stop(0%,#AE3C3B), color-stop(50%,#471112));
+			background: -moz-gradient(linear, left top, left bottom, color-stop(50%,#471112), color-stop(100%,#AE3C3B), color-stop(0%,#AE3C3B), color-stop(50%,#471112));
+			background: -ms-gradient(linear, left top, left bottom, color-stop(50%,#471112), color-stop(100%,#AE3C3B), color-stop(0%,#AE3C3B), color-stop(50%,#471112));
+			transition: all .5s;
+			padding: 1px;
+			font-family:Arial, 'sans-serif';
+		}
+		.veen{
+			width: 90%;
+			height:90%;
+			margin: 50px auto;
+			background: transparent;
+			min-height: 400px;
+			display:table;
+			position: relative;
+			border:2px solid white;
+			border-radius:10px;
+			-webkit-border-radius:10px;
+			-moz-border-radius:10px;
+			-ms-border-radius:10px;
+			box-shadow: 0 0 4px rgba(0,0,0,.14), 0 4px 8px rgba(0,0,0,.28);
+		}
+		.veen > div {
+			display: table-cell;
+			vertical-align: middle;
+			text-align: center;
+			color: #1D1C1A;
+		}
+		.veen button{
+			background: #A26517;
+			//background-image: linear-gradient(90deg, #e0b722, #ff4931);
+			display: inline-block;
+			padding: 10px 30px;
+			border: 3px solid white;
+			border-radius: 50px;
+			-webkit-border-radius:50px;
+			-moz--webkit-border-radius:50px;
+			-ms--webkit-border-radius:50px;
+			background-clip: padding-box;
+			position: relative;
+			color: #FFF;
+			//box-shadow: 0 0 4px rgba(0,0,0,.14), 0 4px 8px rgba(0,0,0,.28);
+			transition: all .25s;
+			
+		}
+		.veen button.dark{
+			//border-color: #471112;
+			background: #AE3C3B;
+			
+		}
+		.veen .move button.dark{
+			border-color: #e0b722;
+			background: #e0b722;
+			
+		}
+		.veen .splits p{
+			font-size: 16px;
+			font-weight:bold;
+			font-family:Arial;
+			color:white;
+		}
+		.veen .splits p img{
+			width:350px;
+			
+		}
+		.veen button:active{
+			box-shadow: none;			
+		}
+		.veen button:focus{
+			outline: none;			
+		}
+		.veen > .wrapper {
+			position: absolute;
+			width:40%;
+			height: 102%;
+			top: -1%;
+			left: -1%;
+			background: white;
+			border-radius:10px;
+			-webkit-border-radius:10px;
+			-moz-border-radius:10px;
+			-ms-border-radius:10px;
+			box-shadow: 0 0 4px rgba(0,0,0,.14), 0 4px 8px rgba(0,0,0,.28);
+			transition: all .5s;
+			color: #303030;
+			overflow: hidden;
+			
+		}
+		.veen .wrapper > form{
+			padding: 15px 30px 30px;
+			width: 100%;
+			transition: all .5s;
+			background: transparent;
+			
+			
+		}
+.veen .wrapper > form:focus{
+  outline: none;
+}
+		.veen .wrapper #login{
+			padding-top: 35%;
+      visibility: visible;
+		}
+		.veen .wrapper #register{
+			transform: translateY(-80%) translateX(100%);
+      visibility: hidden;
+		}
+		.veen .wrapper.move #register{
+			transform: translateY(-80%) translateX(0%);
+      visibility: visible;
+		}
+		.veen .wrapper.move #login{
+			transform: translateX(-100%);
+      visibility: hidden;
+		}
+		.veen .wrapper > form > div {
+			position: relative;
+			margin-top: 15px;
+			margin-bottom: 15px;
+			font-size:18px;
+			text-align:justify;
+		}
+		.veen .wrapper label{
+			position: absolute;
+			top: -7px;
+			font-size: 12px;
+			white-space: nowrap;
+			background: #fff;
+			text-align: left;
+			left: 15px;
+			padding: 0 5px;
+			color: #999;
+			pointer-events: none;
+		}
+		.veen .wrapper h3{
+			margin-bottom: 25px;
+		}
+		.veen .wrapper input{
+			height: 40px;
+			padding: 5px 15px;
+			width: 100%;
+			border: solid 1px #999;
+		}
+.veen .wrapper input{
+			height: 40px;
+			padding: 5px 15px;
+			width: 100%;
+			border: solid 1px #999;
+		}
+		.veen .wrapper input:focus{
+			outline: none;
+			border-color: #ff4931;
+		}
+		.veen > .wrapper.move{
+			left: 45%;
+		}
+		.veen > .wrapper.move input:focus{
+			border-color: #e0b722;
+		}
+		@media (max-width: 1200px){
+		
+		.veen .splits p{
+			font-size: 13px;
+			font-weight:bold;
+		}
+		.veen .splits p img{
+			width:300px;
+			
+		}
+		.veen .wrapper > form{
+			padding: 0px 3px 3px;
+			width: 100%;
+			transition: all .5s;
+			background: #fff;
+			
+		}
+		}
+		@media (max-width: 1024px){
+		.veen .splits p{
+			font-size: 12px;
+			font-weight:bold;
+		}
+		.veen .splits p img{
+			width:250px;
+			
+		}
+		.veen .wrapper > form{
+			padding: 0px 3px 3px;
+			width: 100%;
+			transition: all .5s;
+			background: #fff;
+			
+		}
+		}
+		@media (max-width: 767px){
+			.veen{
+				padding: 5px;
+				margin: 0;
+				width: 100%;
+				display: block;
+			}
+			.veen > .wrapper{
+				position: relative;
+				height: auto;
+				top: 0;
+				left: 0;
+				width: 100%;
+			}
+			.veen > div{
+				display: inline-block;
+			}
+			.splits{
+				width: 50%;
+				background: #fff;
+				float: left;
+			}
+			.splits button{
+				width: 100%;
+				border-radius: 0;
+				background: #505050; 
+				border: 0;
+				opacity: .7;
+			}
+			.splits button.active{
+				opacity: 1;
+			}
+			.splits button.active{
+				opacity: 1;
+				background: #ff4931;
+			}
+			.splits.rgstr-btn button.active{
+				background: #e0b722;
+			}
+			.splits p{
+				display: none;
+			}
+			.veen > .wrapper.move{
+				left: 0%;
+			}
+		}
+
+input:-webkit-autofill, textarea:-webkit-autofill, select:-webkit-autofill{
+  box-shadow: inset 0 0 0 50px #fff
+}

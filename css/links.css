@@ -1,0 +1,136 @@
+.red{
+	position:fixed;/*posicion fija*/
+	top:230px;/*lo bajamos en medio de la pantalla*/
+	z-index:100;/*esto lo ponemos para que sea prioridad y se pueda linkear*/
+	left:0;/*para que quede pegado a la izquierda y no se distorcione*/
+	
+}
+#snte a{
+	
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#snte a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+
+
+#curp a{
+	
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#curp a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+
+
+#ine a{
+	clear:both;
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#ine a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+
+#rfc a{
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#rfc a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+#isste a{
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+	
+}
+#isste a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+#talonpago a{
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#talonpago a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}
+#talonpagojubilados a{
+	background:#FDFEFE;
+	padding:20px 5px;
+	
+	color:#fff;
+	text-decoration:none;
+	width:5px;
+	transition: all 0.4s ease; /*hace que la transicion sea curva con ease*/
+	box-shadow: 0 0 2px #ccc;
+	display: inline-block;
+}
+#talonpagojubilados a:hover{
+	background:#FDFEFE;
+	padding:20px 67px;
+	box-shadow: 0 0 2px #ccc;
+	transition: all 0.5s ease;
+}

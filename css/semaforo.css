@@ -1,0 +1,36 @@
+ul.semaforo {
+position: relative;
+width: 100px; /* para 5 (ancho li x nº de círculos total) */
+margin: 10px auto;
+padding: 0;
+list-style-type: none;
+margin-left:10px;
+}
+ul.semaforo li {
+position: relative;
+display: block;
+float: left;
+width: 20px; /* ancho de cada círculo */
+height: 20px;
+border-radius: 50%;
+background: lightgrey;
+text-align:center-left;
+margin-left:10px;
+}
+
+
+.rojo li:nth-of-type(1) {
+background: #cc0000;
+}
+.naranja li:nth-of-type(2) {
+background: #FF9326;
+}
+.verde li:nth-of-type(3) {
+background: #00ff00;
+}
+.azul li:nth-of-type(4) {
+background: #3366ff;
+}
+.amarillo li:nth-of-type(5) {
+background: #ffff00;
+}

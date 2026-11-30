@@ -1,0 +1,182 @@
+
+.mnu{
+	background: #993A00;
+	color:#FF6F00;
+}
+
+
+ul li:hover{
+	background:#dfefef;
+}
+ul li a:hover{
+	background:#dfefef;
+}
+
+.encabezado1 h4{
+			color:#454545;
+			text-align:center;
+			font-family:Verdana, serif;
+			font-size:18px;
+			font-weight:600px;
+		}
+
+@media only screen and (max-width: 490px) {
+		.encabezado1 h4{
+			color:#454545;
+			text-align:center;
+			font-family:Verdana, serif;
+			font-size:9px;
+			font-weight:bold;
+		}
+		}
+
+.encabezado2 h5{
+	color:#454545;
+			text-align:right;
+			font-family:Verdana, serif;
+			font-size:18px;
+			font-weight:600px;
+		}
+
+@media only screen and (max-width: 490px) {
+		.encabezado2 h5{
+			color:#454545;
+			text-align:right;
+			font-family:Verdana, serif;
+			font-size:9px;
+			font-weight:bold;
+		}
+		}
+
+.encabezadoano h4{
+	color:#454545;
+			text-align:center;
+			font-family:arial;
+			font-size:17px;
+			font-weight:bold;
+		}
+
+@media only screen and (max-width: 490px) {
+		.encabezadoano h4{
+			color:#454545;
+			text-align:center;
+			font-family:arial;
+			font-size:7px;
+			font-weight:bold;
+		}
+		}
+		
+/*INICIA CARRUSEL*/
+.carousel-control.left
+			{
+				background: none;
+			}
+			.carousel-control.right
+			{
+				background: none;
+			}
+
+			.carousel-control
+			{
+				position: absolute;
+				top: 45%;
+				bottom: 0;
+				left: 0;
+				width: 15%;
+				font-size: auto;
+				color: #fff;
+				text-align: center;
+				opacity: 1;
+				text-shadow: none;
+			}
+			.carousel-control:hover
+			{
+				color: darkorange;
+			}
+			.carousel-indicators
+			{
+				bottom: -50px;
+				
+			}
+			.carousel-indicators li
+			{
+				display: inline-block;
+				width: 10px;
+				height: 10px;
+				margin: 1px;
+				text-indent: -999px;
+				cursor: pointer;
+				background-color: #000\9;
+				background-color: rgba(0,0,0,0);
+				border: 1px solid darkorange;
+				border-radius: 50%;
+				
+			}
+			.carousel-indicators .active
+			{
+				width: 12px;
+				height: 12px;
+				margin: 0;
+				background-color: darkorange;
+				
+			}
+			.carousel-caption
+			{
+				position: absolute;
+				right: 0;
+				bottom: 0;
+				left: 0;
+				z-index: 10;
+				padding-top: 20px;
+				padding-bottom: 20px;
+				color: #fff;
+				text-align: center;
+				background: rgba(0,0,0,0.4);
+			}
+	/*FIN CARRUSEL*/		
+			
+			
+			
+			
+			
+			/*INICIA FOOTER*/
+
+.footer {
+    padding: 50px 0 20px 0;
+    background-color: #BA4A00;
+    color: #FDFEFE;
+}
+.footer .title{text-align: left;color:#fff;font-size:50px;}
+
+
+.footer .social-icon{padding:0px;margin:0px;}
+.footer .social-icon a{display:inline-block;color:#fff;font-size:25px;padding:5px;}
+.footer .acount-icon a{display:block;color:#fff;font-size:18px;padding:5px;text-decoration:none;}
+.footer .acount-icon .fa{margin-right:25px;}
+
+
+.footer .category a {
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+    padding: 5px 20px;
+    margin: 1px;
+    border-radius:4px;
+    margin-top: 6px;
+    background-color: black;
+    border: solid 1px #fff;
+}
+
+.footer .payment{margin:0px;padding:0px;list-style-type:none}
+.footer .payment li{list-style-type:none}
+.footer .payment li a {
+    text-decoration: none;
+    display: inline-block;
+    color: #fff;
+    float: left;
+    font-size: 25px;
+    padding: 10px 10px;
+}
+
+/*TERMINA FOOTER*/
+
